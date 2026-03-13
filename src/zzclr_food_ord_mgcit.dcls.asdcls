@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZZCLR_FOOD_ORD_MGCIT'
+@MappingRole: true
+define role ZZCLR_FOOD_ORD_MGCIT {
+  grant select on ZZCLR_FOOD_ORD_MGCIT
+  where TRUE;
+}

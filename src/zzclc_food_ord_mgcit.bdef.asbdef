@@ -1,0 +1,20 @@
+projection implementation in class ZZCLBP_C_FOOD_ORD_MGCIT unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for ZZCLC_FOOD_ORD_MGCIT alias ZzclcFoodOrdMgcit
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+}

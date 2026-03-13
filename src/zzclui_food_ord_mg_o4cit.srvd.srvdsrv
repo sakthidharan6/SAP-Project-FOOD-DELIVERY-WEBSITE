@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZZCLC_FOOD_ORD_MGCIT'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZZCLC_FOOD_ORD_MGCIT'
+  }
+}
+define service ZZCLUI_FOOD_ORD_MG_O4CIT provider contracts odata_v4_ui {
+  expose ZZCLC_FOOD_ORD_MGCIT;
+}

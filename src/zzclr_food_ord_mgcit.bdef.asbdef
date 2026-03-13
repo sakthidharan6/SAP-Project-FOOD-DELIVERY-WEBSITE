@@ -1,0 +1,51 @@
+managed implementation in class ZZCLBP_R_FOOD_ORD_MGCIT unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZZCLR_FOOD_ORD_MGCIT alias ZzclrFoodOrdMgcit
+persistent table ZFOOD_ORD_MG
+extensible
+draft table ZZCLFD_ORD_DCIT
+etag master LastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   OrderID;
+
+  field ( readonly )
+   CreatedAt,
+   CreatedBy,
+   LastChangedAt,
+   LastChangedBy;
+
+  field ( readonly : update )
+   OrderID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZFOOD_ORD_MG corresponding extensible
+  {
+    OrderID = ORDER_ID;
+    CustomerName = CUSTOMER_NAME;
+    FoodItem = FOOD_ITEM;
+    Quantity = QUANTITY;
+    Currency = CURRENCY;
+    Price = PRICE;
+    OrderStatus = ORDER_STATUS;
+    CreatedAt = CREATED_AT;
+    CreatedBy = CREATED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+  }
+
+}

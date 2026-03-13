@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZZCLC_FOOD_ORD_MGCIT'
+@MappingRole: true
+define role ZZCLC_FOOD_ORD_MGCIT {
+  grant select on ZZCLC_FOOD_ORD_MGCIT
+  where INHERITING CONDITIONS FROM ENTITY ZZCLR_FOOD_ORD_MGCIT REPLACING { ROOT WITH _BaseEntity };
+}
